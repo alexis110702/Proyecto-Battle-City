@@ -1,0 +1,13 @@
+﻿// Incluye todas las entidades para que queden definidas en el ensamblado CadBattle.dll
+#include "Config.h"
+#include "Enumeraciones.h"
+#include "Entidad.h"
+#include "Tanque.h"
+#include "Jugador.h"
+#include "Enemigo.h"
+#include "Bloque.h"
+#include "PowerUp.h"
+#include "Proyectil.h"
+#include "Mapa.h"
+#include "EstadoJuego.h"
+#include "Puntuacion.h"
